@@ -12,7 +12,7 @@ Build toolchain and process
 
 Code structure and terminology
 
-Repo file/folder organization
+[[Repo Organization]]
 
 Code style guide
 
