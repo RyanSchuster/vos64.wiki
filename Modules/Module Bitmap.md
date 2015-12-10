@@ -1,10 +1,10 @@
-#Module bitmap
+#Module Bitmap
 routines for managing bitmaps used for allocation
 ##Detail
 
-##Functions
 ##Calls
 ##Called By
+##Functions
 ###BitmapBitClear
 
 Clears a bit in a bitmap
