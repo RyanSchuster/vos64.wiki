@@ -3,11 +3,17 @@
 ##Detail
 
 ##Functions
+
+
 ##Calls
 * <Null Module> - 
+
+
 ##Called By
 * <Null Module> - 
 * bitmap - routines for managing bitmaps used for allocation
+
+
 #Module bitmap
 routines for managing bitmaps used for allocation
 ##Detail
@@ -27,8 +33,14 @@ Sets a bit in a bitmap
 Sets a block of bits in a bitmap
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 ##Calls
 * <Null Module> - 
 * bitmap - routines for managing bitmaps used for allocation
+
+
 ##Called By
 * bitmap - routines for managing bitmaps used for allocation
+
+

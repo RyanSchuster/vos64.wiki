@@ -16,9 +16,13 @@ none
 
 none
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function DebugRegComp
 
 Part of Module <Null Module>
@@ -31,9 +35,13 @@ Part of Module <Null Module>
 ##Detail
 
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function BitmapPrint
 
 Part of Module <Null Module>
@@ -48,9 +56,13 @@ Part of Module <Null Module>
 ##Calls
 * DebugPrintHexQ - 
 * DebugNewLine - 
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function BitmapBitSet
 
 Sets a bit in a bitmap
@@ -69,9 +81,13 @@ none
 
 none
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function DebugPrintHexQ
 
 Part of Module <Null Module>
@@ -84,8 +100,12 @@ Part of Module <Null Module>
 ##Detail
 
 ##Calls
+
+
 ##Called By
 * BitmapPrint - 
+
+
 #Function BitmapRangeFind
 
 Finds the first block of clear bits in a bitmap
@@ -108,9 +128,13 @@ The 64-bit alignment of the start bit index that happens in BitmapBitFind
 does NOT occur in this function, as it could lead to an actual bug when this
 function is used to scan for a block of at least some minimum size.
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function BitmapRangeClear
 
 Clears a block of bits in a bitmap
@@ -130,9 +154,13 @@ none
 
 none
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function BitmapRangeSet
 
 Sets a block of bits in a bitmap
@@ -152,9 +180,13 @@ none
 
 none
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function DebugNewLine
 
 Part of Module <Null Module>
@@ -167,8 +199,12 @@ Part of Module <Null Module>
 ##Detail
 
 ##Calls
+
+
 ##Called By
 * BitmapPrint - 
+
+
 #Function BitmapBitFind
 
 Finds the first clear bit in a bitmap
@@ -191,9 +227,13 @@ conditions it could return a bit before the start bit.  The start bit index
 parameter is intended to be taken as a hint to speed up scans by starting
 past a large group of ones, so this behavior is not treated as a bug.
 ##Calls
+
+
 ##Called By
 * BitmapTest - 
 Runs regression tests of bitmap functions
+
+
 #Function BitmapTest
 
 Runs regression tests of bitmap functions
@@ -224,4 +264,8 @@ Clears a block of bits in a bitmap
 * BitmapRangeSet - 
 Sets a block of bits in a bitmap
 * BitmapPrint - 
+
+
 ##Called By
+
+
