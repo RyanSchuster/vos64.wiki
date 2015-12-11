@@ -3,7 +3,9 @@
 * [src](#src)
 * [inc](#inc)
   * [defs](#defs)
-* [doc](#doc)
+* [scripts](#scripts)
+  * [doc](#doc)
+    * [vos64.wiki](#vos64.wiki)
 * [obj](#obj)
 * [bin](#bin)
 * [media](#media)
@@ -35,9 +37,19 @@ See also:
 * (TODO: Link to source tree page)
 * (TODO: Link to *.h code style page)
 
+#### scripts
+
+This directory contains Python scripts for autodocumentation, code review, and whatever else I need.
+
+* (TODO: Link to pages for scanners and suchlike)
+
 #### doc
 
-This directory contains documentation and source scanning scripts.
+This directory contains the output of the autodox scripts before it gets prettified and dumped into vos64.wiki/
+
+#### vos64.wiki
+
+This is the git repo for this wiki included as a submodule.  Final output of the autodox scripts gets dumped here.
 
 #### obj
 
@@ -52,5 +64,17 @@ This directory contains the final binary build product, kernel.bin
 This directory contains stuff for making bootable media, as well as the final bootable media images
 
 #### LICENSE.txt
+
+Software license for this project.  I think it's some flavor of the BSD license.  I don't know for sure; I didn't read it either.
+
 #### link.ld
+
+Linker script
+
+* (TODO: link to linkerscript page)
+
 #### Makefile
+
+Makefile
+
+* (TODO: link to makefile page)
