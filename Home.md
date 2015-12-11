@@ -18,7 +18,7 @@ Code style guide
 
 ## Documentation
 
-Static memory map and boot process
+[[Memory Map and Boot Process]]
 
 Source tree
 
