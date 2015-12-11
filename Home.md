@@ -8,7 +8,7 @@ The goal of VOS is to be more unix than Unix.
 
 ## Paradocumentation
 
-Build toolchain and process
+[[Build Toolchain and Process]]
 
 Code structure and terminology
 
