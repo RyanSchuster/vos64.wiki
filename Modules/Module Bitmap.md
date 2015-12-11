@@ -23,6 +23,8 @@ none
 none
 ####Calls
 ####Called By
+BitmapTest
+
 ---
 ###BitmapBitFind
 
@@ -46,6 +48,8 @@ parameter is intended to be taken as a hint to speed up scans by starting
 past a large group of ones, so this behavior is not treated as a bug.
 ####Calls
 ####Called By
+BitmapTest
+
 ---
 ###BitmapRangeFind
 
@@ -69,6 +73,8 @@ does NOT occur in this function, as it could lead to an actual bug when this
 function is used to scan for a block of at least some minimum size.
 ####Calls
 ####Called By
+BitmapTest
+
 ---
 ###BitmapRangeClear
 
@@ -89,6 +95,8 @@ none
 none
 ####Calls
 ####Called By
+BitmapTest
+
 ---
 ###BitmapBitSet
 
@@ -108,6 +116,8 @@ none
 none
 ####Calls
 ####Called By
+BitmapTest
+
 ---
 ###BitmapRangeSet
 
@@ -128,6 +138,8 @@ none
 none
 ####Calls
 ####Called By
+BitmapTest
+
 ---
 ###BitmapTest
 
@@ -144,5 +156,21 @@ none
 
 Only present when built with %define TEST_BITMAP 1 in defs.h
 ####Calls
+BitmapBitClear
+
+DebugRegComp
+
+BitmapBitSet
+
+BitmapBitFind
+
+BitmapRangeFind
+
+BitmapRangeClear
+
+BitmapRangeSet
+
+BitmapPrint
+
 ####Called By
 ---
