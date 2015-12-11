@@ -1,6 +1,20 @@
 # Memory Map
 
-(TODO: autogenerate)
+(TODO: autogenerate?)
+
+|Phys Addr|Output Sections|Source Sections|Description|
+|---|---|---|---|
+|`0x00000000`|||Basic PC stuff, probably also used by GRUB during boot|
+|`0x00100000`|`strapon`|`straponHeaders`|Contains the multiboot header, placed at the beginning of the binary so GRUB can find it|
+|||`straponText`|Strapon code, mix of 32- and 64-bit|
+|||`straponData`|Initialized data for the strapon|
+||`straponBss`|`straponBss`|Contains uninitialized data for the strapon|
+|`0x00200000`|`.text`|`.text`|64-bit code for the kernel proper|
+||`.data`|`.data`|Initialized data for the kernel proper|
+||`.bss`|`.bss`|Uninitialized data for the kernel proper|
+||`.reclaim`|`.reclaimText`|Code only used for startup that can be reclaimed as free memory|
+|||`.reclaimData`|Initialized data only used for startup that can be reclaimed as free memory|
+||`.reclaimBss`|`.reclaimBss`|Uninitialized data only used for startup that can be reclaimed as free memory|
 
 # Boot Process
 
