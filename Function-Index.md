@@ -1,13 +1,13 @@
-* [<Null Module>](Module-Index#Module-<Null Module>)
 * [bitmap](Module-Index#Module-bitmap)
-  *[BitmapBitClear](#Function- BitmapBitClear)
-  *[BitmapBitFind](#Function- BitmapBitFind)
-  *[BitmapRangeFind](#Function- BitmapRangeFind)
-  *[BitmapRangeClear](#Function- BitmapRangeClear)
-  *[BitmapBitSet](#Function- BitmapBitSet)
-  *[BitmapRangeSet](#Function- BitmapRangeSet)
-  *[BitmapTest](#Function- BitmapTest)
-#Function BitmapBitClear
+  * [BitmapBitClear](#Function-BitmapBitClear)
+  * [BitmapBitFind](#Function-BitmapBitFind)
+  * [BitmapRangeFind](#Function-BitmapRangeFind)
+  * [BitmapRangeClear](#Function-BitmapRangeClear)
+  * [BitmapBitSet](#Function-BitmapBitSet)
+  * [BitmapRangeSet](#Function-BitmapRangeSet)
+  * [BitmapTest](#Function-BitmapTest)
+
+# Function BitmapBitClear
 
 Clears a bit in a bitmap
 
@@ -33,7 +33,7 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function BitmapBitFind
+# Function BitmapBitFind
 
 Finds the first clear bit in a bitmap
 
@@ -63,7 +63,7 @@ past a large group of ones, so this behavior is not treated as a bug.
 Runs regression tests of bitmap functions
 
 
-#Function BitmapRangeFind
+# Function BitmapRangeFind
 
 Finds the first block of clear bits in a bitmap
 
@@ -93,7 +93,7 @@ function is used to scan for a block of at least some minimum size.
 Runs regression tests of bitmap functions
 
 
-#Function BitmapRangeClear
+# Function BitmapRangeClear
 
 Clears a block of bits in a bitmap
 
@@ -120,7 +120,7 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function BitmapBitSet
+# Function BitmapBitSet
 
 Sets a bit in a bitmap
 
@@ -146,7 +146,7 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function BitmapRangeSet
+# Function BitmapRangeSet
 
 Sets a block of bits in a bitmap
 
@@ -173,7 +173,7 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function BitmapTest
+# Function BitmapTest
 
 Runs regression tests of bitmap functions
 
