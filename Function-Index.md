@@ -1,6 +1,16 @@
+* [<Null Module>](Module-Index#Module-<Null Module>)
+* [bitmap](Module-Index#Module-bitmap)
+  *[BitmapBitClear](#Function- BitmapBitClear)
+  *[BitmapBitFind](#Function- BitmapBitFind)
+  *[BitmapRangeFind](#Function- BitmapRangeFind)
+  *[BitmapRangeClear](#Function- BitmapRangeClear)
+  *[BitmapBitSet](#Function- BitmapBitSet)
+  *[BitmapRangeSet](#Function- BitmapRangeSet)
+  *[BitmapTest](#Function- BitmapTest)
 #Function BitmapBitClear
 
 Clears a bit in a bitmap
+
 Part of Module bitmap
 ##Pass
 
@@ -23,63 +33,28 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function DebugRegComp
+#Function BitmapBitFind
 
-Part of Module <Null Module>
-##Pass
+Finds the first clear bit in a bitmap
 
-##Return
-
-##Side Effects
-
-##Detail
-
-##Calls
-
-
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
-
-
-#Function BitmapPrint
-
-Part of Module <Null Module>
-##Pass
-
-##Return
-
-##Side Effects
-
-##Detail
-
-##Calls
-* DebugPrintHexQ - 
-* DebugNewLine - 
-
-
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
-
-
-#Function BitmapBitSet
-
-Sets a bit in a bitmap
 Part of Module bitmap
 ##Pass
 
 rsi	-> bitmap
 rcx	= bitmap size in qwords
-rax	= bit index to set
+rax	= bit index to start search
 ##Return
 
-none
+cf	= set if no free bits, clear otherwise
+rax	= bit index of found bit
 ##Side Effects
 
 ##Detail
 
-none
+The start bit index is 64-bit aligned before starting, so under some
+conditions it could return a bit before the start bit.  The start bit index
+parameter is intended to be taken as a hint to speed up scans by starting
+past a large group of ones, so this behavior is not treated as a bug.
 ##Calls
 
 
@@ -88,27 +63,10 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function DebugPrintHexQ
-
-Part of Module <Null Module>
-##Pass
-
-##Return
-
-##Side Effects
-
-##Detail
-
-##Calls
-
-
-##Called By
-* BitmapPrint - 
-
-
 #Function BitmapRangeFind
 
 Finds the first block of clear bits in a bitmap
+
 Part of Module bitmap
 ##Pass
 
@@ -138,6 +96,7 @@ Runs regression tests of bitmap functions
 #Function BitmapRangeClear
 
 Clears a block of bits in a bitmap
+
 Part of Module bitmap
 ##Pass
 
@@ -145,6 +104,32 @@ rsi	-> bitmap
 rcx	= bitmap size in qwords
 rax	= bit index of first bit in range
 rbx	= length of range in bits
+##Return
+
+none
+##Side Effects
+
+##Detail
+
+none
+##Calls
+
+
+##Called By
+* BitmapTest - 
+Runs regression tests of bitmap functions
+
+
+#Function BitmapBitSet
+
+Sets a bit in a bitmap
+
+Part of Module bitmap
+##Pass
+
+rsi	-> bitmap
+rcx	= bitmap size in qwords
+rax	= bit index to set
 ##Return
 
 none
@@ -164,6 +149,7 @@ Runs regression tests of bitmap functions
 #Function BitmapRangeSet
 
 Sets a block of bits in a bitmap
+
 Part of Module bitmap
 ##Pass
 
@@ -187,56 +173,10 @@ none
 Runs regression tests of bitmap functions
 
 
-#Function DebugNewLine
-
-Part of Module <Null Module>
-##Pass
-
-##Return
-
-##Side Effects
-
-##Detail
-
-##Calls
-
-
-##Called By
-* BitmapPrint - 
-
-
-#Function BitmapBitFind
-
-Finds the first clear bit in a bitmap
-Part of Module bitmap
-##Pass
-
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index to start search
-##Return
-
-cf	= set if no free bits, clear otherwise
-rax	= bit index of found bit
-##Side Effects
-
-##Detail
-
-The start bit index is 64-bit aligned before starting, so under some
-conditions it could return a bit before the start bit.  The start bit index
-parameter is intended to be taken as a hint to speed up scans by starting
-past a large group of ones, so this behavior is not treated as a bug.
-##Calls
-
-
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
-
-
 #Function BitmapTest
 
 Runs regression tests of bitmap functions
+
 Part of Module bitmap
 ##Pass
 
