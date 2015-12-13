@@ -16,8 +16,6 @@
   * [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
   * [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
-* [[No_Module|module-index#module-no_module]] - 
-
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
   * [[PagingInit|function-index#function-paginginit]] -  Initializes hardware paging mechanism
   * [[PagingUnmap|function-index#function-pagingunmap]] -  Removes a virtual->physical memory mapped region
@@ -51,7 +49,7 @@
   * [[SerialClrScr|function-index#function-serialclrscr]] -  Records that a screen clear happened
 
 * [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
-  * [[StraponStart|function-index#function-straponstart]] -  Entry point for the 32-bit to 64-bit stage
+  * [[StraponEntry|function-index#function-straponentry]] -  Entry point for the 32-bit to 64-bit stage
 
 * [[Layout|module-index#module-layout]] - 
 
@@ -1251,7 +1249,7 @@ None
 
 ---
 
-# Function StraponStart
+# Function StraponEntry
 
 Part of Module [[Strapon|module-index#module-strapon]]
 
@@ -1263,7 +1261,7 @@ None
 
 ## Return
 
-None
+* Doesn't return
 
 ## Side Effects
 
@@ -1271,6 +1269,8 @@ None
 
 ## Detail
 
+Sets up some temporary paging structures, enters long mode, and jumps to the
+entry point of the kernel proper (Entry).
 
 
 ## Calls

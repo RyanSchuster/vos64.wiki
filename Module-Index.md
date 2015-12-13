@@ -4,7 +4,6 @@
 
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
-* [[No_Module|module-index#module-no_module]] - 
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[Entry|module-index#module-entry]] - 
@@ -65,26 +64,6 @@ Debug module.
 ## Called By
 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
-
----
-
-# Module No_Module
-
-
-
-## Detail
-
-
-
-## Functions
-
-
-## Calls
-
-* [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
-
-## Called By
-
 
 ---
 
@@ -215,14 +194,13 @@ in the lower 2MB of ram.
 
 ## Functions
 
-* [[StraponStart|function-index#function-straponstart]] -  Entry point for the 32-bit to 64-bit stage
+* [[StraponEntry|function-index#function-straponentry]] -  Entry point for the 32-bit to 64-bit stage
 
 ## Calls
 
 
 ## Called By
 
-* [[No_Module|module-index#module-no_module]] - 
 
 ---
 
