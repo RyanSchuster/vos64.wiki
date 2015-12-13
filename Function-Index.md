@@ -1,3 +1,5 @@
+![Sexy Callgraph Image](callgraph.png)
+
 # Contents
 
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
@@ -13,6 +15,8 @@
   * [[BitmapBitSet|function-index#function-bitmapbitset]] -  Sets a bit in a bitmap
   * [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
   * [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
+
+* [[No_Module|module-index#module-no_module]] - 
 
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
   * [[PagingInit|function-index#function-paginginit]] -  Initializes hardware paging mechanism
@@ -45,8 +49,6 @@
 
 * [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
   * [[StraponStart|function-index#function-straponstart]] -  Entry point for the 32-bit to 64-bit stage
-
-* [[No Module|module-index#module-no module]] - 
 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
   * [[PMemFree2M|function-index#function-pmemfree2m]] -  Frees a 2MB pageframe

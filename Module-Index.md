@@ -1,12 +1,14 @@
+![Sexy Callgraph Image](callgraph.png)
+
 # Contents
 
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+* [[No_Module|module-index#module-no_module]] - 
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
 * [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
-* [[No Module|module-index#module-no module]] - 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 
 ---
@@ -29,8 +31,8 @@ Debug module.
 
 ## Calls
 
+* [[No_Module|module-index#module-no_module]] - 
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
-* [[No Module|module-index#module-no module]] - 
 
 ## Called By
 
@@ -60,12 +62,37 @@ Debug module.
 ## Calls
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
-* [[No Module|module-index#module-no module]] - 
+* [[No_Module|module-index#module-no_module]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ## Called By
 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+
+---
+
+# Module No_Module
+
+
+
+## Detail
+
+
+
+## Functions
+
+
+## Calls
+
+* [[Debug|module-index#module-debug]] -  Useful routines for debugging
+* [[No_Module|module-index#module-no_module]] - 
+
+## Called By
+
+* [[No_Module|module-index#module-no_module]] - 
+* [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
+* [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
@@ -132,7 +159,7 @@ DEBUG_SERIAL macros are set to 1, respectively.
 ## Called By
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
-* [[No Module|module-index#module-no module]] - 
+* [[No_Module|module-index#module-no_module]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
@@ -188,31 +215,6 @@ in the lower 2MB of ram.
 
 ---
 
-# Module No Module
-
-
-
-## Detail
-
-
-
-## Functions
-
-
-## Calls
-
-* [[Debug|module-index#module-debug]] -  Useful routines for debugging
-* [[No Module|module-index#module-no module]] - 
-
-## Called By
-
-* [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
-* [[Console|module-index#module-console]] -  Console output for out-of-band debugging
-* [[No Module|module-index#module-no module]] - 
-* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
-
----
-
 # Module PMem
 
  Physical memory (pageframe) allocator
@@ -234,8 +236,8 @@ in the lower 2MB of ram.
 
 ## Calls
 
+* [[No_Module|module-index#module-no_module]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
-* [[No Module|module-index#module-no module]] - 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 
 ## Called By
