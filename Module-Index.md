@@ -7,8 +7,10 @@
 * [[No_Module|module-index#module-no_module]] - 
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
+* [[Entry|module-index#module-entry]] - 
 * [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
 * [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
+* [[Layout|module-index#module-layout]] - 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 
 ---
@@ -31,7 +33,6 @@ Debug module.
 
 ## Calls
 
-* [[No_Module|module-index#module-no_module]] - 
 
 ## Called By
 
@@ -60,7 +61,6 @@ Debug module.
 ## Calls
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
-* [[No_Module|module-index#module-no_module]] - 
 
 ## Called By
 
@@ -81,13 +81,10 @@ Debug module.
 
 ## Calls
 
-* [[Debug|module-index#module-debug]] -  Useful routines for debugging
+* [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
 
 ## Called By
 
-* [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
-* [[Console|module-index#module-console]] -  Console output for out-of-band debugging
-* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
 
@@ -151,8 +148,29 @@ DEBUG_SERIAL macros are set to 1, respectively.
 
 ## Called By
 
-* [[No_Module|module-index#module-no_module]] - 
+* [[Entry|module-index#module-entry]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+
+---
+
+# Module Entry
+
+
+
+## Detail
+
+
+
+## Functions
+
+* [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
+
+## Calls
+
+* [[Debug|module-index#module-debug]] -  Useful routines for debugging
+
+## Called By
+
 
 ---
 
@@ -204,6 +222,26 @@ in the lower 2MB of ram.
 
 ## Called By
 
+* [[No_Module|module-index#module-no_module]] - 
+
+---
+
+# Module Layout
+
+
+
+## Detail
+
+
+
+## Functions
+
+
+## Calls
+
+
+## Called By
+
 
 ---
 
@@ -228,7 +266,6 @@ in the lower 2MB of ram.
 
 ## Calls
 
-* [[No_Module|module-index#module-no_module]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ## Called By

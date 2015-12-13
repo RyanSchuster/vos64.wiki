@@ -42,6 +42,9 @@
   * [[DebugNewLine|function-index#function-debugnewline]] -  Puts the cursor on the next line
   * [[DebugPutRaw|function-index#function-debugputraw]] -  Prints a character, not handling special characters
 
+* [[Entry|module-index#module-entry]] - 
+  * [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
+
 * [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
   * [[SerialInit|function-index#function-serialinit]] -  Sets up the serial port for output
   * [[SerialPutChar|function-index#function-serialputchar]] -  Writes a character to the serial port, handling special characters
@@ -49,6 +52,8 @@
 
 * [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
   * [[StraponStart|function-index#function-straponstart]] -  Entry point for the 32-bit to 64-bit stage
+
+* [[Layout|module-index#module-layout]] - 
 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
   * [[PMemFree2M|function-index#function-pmemfree2m]] -  Frees a 2MB pageframe
@@ -588,7 +593,7 @@ TODO: Set up breakpoint handler
 
 ## Called By
 
-* [[Entry|function-index#function-entry]] - 
+* [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
 
 ---
 
@@ -1115,6 +1120,37 @@ Nonprintable characters are displayed as '.'
 ## Called By
 
 * [[DebugCoreDump|function-index#function-debugcoredump]] -  Dumps a block of memory to the screen in hex/ascii
+
+---
+
+# Function Entry
+
+Part of Module [[Entry|module-index#module-entry]]
+
+ Entry point for the kernel proper
+
+## Pass
+
+None
+
+## Return
+
+* Doesn't return
+
+## Side Effects
+
+None
+
+## Detail
+
+
+
+## Calls
+
+* [[DebugInit|function-index#function-debuginit]] -  Sets up debug printing and sets up the breakpoint handler
+
+## Called By
+
 
 ---
 
