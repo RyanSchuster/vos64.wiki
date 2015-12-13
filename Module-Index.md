@@ -32,12 +32,10 @@ Debug module.
 ## Calls
 
 * [[No_Module|module-index#module-no_module]] - 
-* [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 
 ## Called By
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
-* [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 
 ---
 
@@ -63,12 +61,10 @@ Debug module.
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[No_Module|module-index#module-no_module]] - 
-* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ## Called By
 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
-* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
 
@@ -86,11 +82,9 @@ Debug module.
 ## Calls
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
-* [[No_Module|module-index#module-no_module]] - 
 
 ## Called By
 
-* [[No_Module|module-index#module-no_module]] - 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
@@ -152,13 +146,11 @@ DEBUG_SERIAL macros are set to 1, respectively.
 
 ## Calls
 
-* [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 
 ## Called By
 
-* [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[No_Module|module-index#module-no_module]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
@@ -238,11 +230,9 @@ in the lower 2MB of ram.
 
 * [[No_Module|module-index#module-no_module]] - 
 * [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
-* [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 
 ## Called By
 
-* [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 
 ---
 
