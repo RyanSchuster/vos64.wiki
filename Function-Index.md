@@ -70,7 +70,7 @@ Part of Module [[Console|module-index#module-console]]
 
 |location||description|
 |:---|:---:|:---|
-|al	|=|| character to print|
+|al	|=| character to print|
 
 ## Return
 
@@ -171,9 +171,9 @@ Part of Module [[Bitmap|module-index#module-bitmap]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| bitmap|
-|rcx	|=|| bitmap size in qwords|
-|rax	|=|| bit index to clear|
+|rsi	|->| bitmap|
+|rcx	|=| bitmap size in qwords|
+|rax	|=| bit index to clear|
 
 ## Return
 
@@ -207,16 +207,16 @@ Part of Module [[Bitmap|module-index#module-bitmap]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| bitmap|
-|rcx	|=|| bitmap size in qwords|
-|rax	|=|| bit index to start search|
+|rsi	|->| bitmap|
+|rcx	|=| bitmap size in qwords|
+|rax	|=| bit index to start search|
 
 ## Return
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| set if no free bits, clear otherwise|
-|rax	|=|| bit index of found bit|
+|cf	|=| set if no free bits, clear otherwise|
+|rax	|=| bit index of found bit|
 
 ## Side Effects
 
@@ -249,17 +249,17 @@ Part of Module [[Bitmap|module-index#module-bitmap]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| bitmap|
-|rcx	|=|| bitmap size in qwords|
-|rax	|=|| bit index to start search|
+|rsi	|->| bitmap|
+|rcx	|=| bitmap size in qwords|
+|rax	|=| bit index to start search|
 
 ## Return
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| set if no clear bits, clear otherwise|
-|rax	|=|| bit index of first bit in found range|
-|rbx	|=|| length of found range in bits|
+|cf	|=| set if no clear bits, clear otherwise|
+|rax	|=| bit index of first bit in found range|
+|rbx	|=| length of found range in bits|
 
 ## Side Effects
 
@@ -291,10 +291,10 @@ Part of Module [[Bitmap|module-index#module-bitmap]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| bitmap|
-|rcx	|=|| bitmap size in qwords|
-|rax	|=|| bit index of first bit in range|
-|rbx	|=|| length of range in bits|
+|rsi	|->| bitmap|
+|rcx	|=| bitmap size in qwords|
+|rax	|=| bit index of first bit in range|
+|rbx	|=| length of range in bits|
 
 ## Return
 
@@ -328,9 +328,9 @@ Part of Module [[Bitmap|module-index#module-bitmap]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| bitmap|
-|rcx	|=|| bitmap size in qwords|
-|rax	|=|| bit index to set|
+|rsi	|->| bitmap|
+|rcx	|=| bitmap size in qwords|
+|rax	|=| bit index to set|
 
 ## Return
 
@@ -363,10 +363,10 @@ Part of Module [[Bitmap|module-index#module-bitmap]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| bitmap|
-|rcx	|=|| bitmap size in qwords|
-|rax	|=|| bit index of first bit in range|
-|rbx	|=|| length of range in bits|
+|rsi	|->| bitmap|
+|rcx	|=| bitmap size in qwords|
+|rax	|=| bit index of first bit in range|
+|rbx	|=| length of range in bits|
 
 ## Return
 
@@ -508,7 +508,7 @@ Part of Module [[Paging|module-index#module-paging]]
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| set if mapping overlaps existing region, clear on success|
+|cf	|=| set if mapping overlaps existing region, clear on success|
 
 ## Side Effects
 
@@ -536,7 +536,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|dx	|=|| number to print|
+|dx	|=| number to print|
 
 ## Return
 
@@ -602,7 +602,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|dl	|=|| number to print|
+|dl	|=| number to print|
 
 ## Return
 
@@ -635,7 +635,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|al	|=|| character to print|
+|al	|=| character to print|
 
 ## Return
 
@@ -676,14 +676,14 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|r14	|->|| pre snapshot|
-|r15	|->|| post snapshot|
+|r14	|->| pre snapshot|
+|r15	|->| post snapshot|
 
 ## Return
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| set if mismatch, clear if match|
+|cf	|=| set if mismatch, clear if match|
 
 ## Side Effects
 
@@ -717,7 +717,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|rdx	|=|| number to print|
+|rdx	|=| number to print|
 
 ## Return
 
@@ -784,7 +784,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|dx	|=|| number to print|
+|dx	|=| number to print|
 
 ## Return
 
@@ -816,7 +816,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|edx	|=|| number to print|
+|edx	|=| number to print|
 
 ## Return
 
@@ -848,7 +848,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|rsi	|->|| null-terminated string|
+|rsi	|->| null-terminated string|
 
 ## Return
 
@@ -883,7 +883,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|edx	|=|| number to print|
+|edx	|=| number to print|
 
 ## Return
 
@@ -947,8 +947,8 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|rdi	|->|| memory to dump|
-|rcx	|=|| number of 16-byte blocks to dump|
+|rdi	|->| memory to dump|
+|rcx	|=| number of 16-byte blocks to dump|
 
 ## Return
 
@@ -996,7 +996,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|dl	|=|| number to print|
+|dl	|=| number to print|
 
 ## Return
 
@@ -1028,7 +1028,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|rdx	|=|| number to print|
+|rdx	|=| number to print|
 
 ## Return
 
@@ -1094,7 +1094,7 @@ Part of Module [[Debug|module-index#module-debug]]
 
 |location||description|
 |:---|:---:|:---|
-|al	|=|| character to print|
+|al	|=| character to print|
 
 ## Return
 
@@ -1161,7 +1161,7 @@ Part of Module [[Serial|module-index#module-serial]]
 
 |location||description|
 |:---|:---:|:---|
-|al	|=|| character to write|
+|al	|=| character to write|
 
 ## Return
 
@@ -1256,7 +1256,7 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 |location||description|
 |:---|:---:|:---|
-|rax	|->|| pageframe (physical address)|
+|rax	|->| pageframe (physical address)|
 
 ## Return
 
@@ -1294,8 +1294,8 @@ None
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| clear on success, set if no available pageframes|
-|rax	|->|| pageframe (physical address)|
+|cf	|=| clear on success, set if no available pageframes|
+|rax	|->| pageframe (physical address)|
 
 ## Side Effects
 
@@ -1323,16 +1323,16 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 |location||description|
 |:---|:---:|:---|
-|rcx	|=|| requested block size in 4K pageframes|
+|rcx	|=| requested block size in 4K pageframes|
 
 ## Return
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| clear on success, set if no available pageframes|
-|rax	|->|| first pageframe in block (physical address)|
-|rbx	|=|| allocated block size (see note)|
-|rcx	|=|| number of requested pageframes not allocated|
+|cf	|=| clear on success, set if no available pageframes|
+|rax	|->| first pageframe in block (physical address)|
+|rbx	|=| allocated block size (see note)|
+|rcx	|=| number of requested pageframes not allocated|
 
 ## Side Effects
 
@@ -1368,7 +1368,7 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 |location||description|
 |:---|:---:|:---|
-|rbx	|->|| multiboot data structure (physical address)|
+|rbx	|->| multiboot data structure (physical address)|
 
 ## Return
 
@@ -1401,15 +1401,15 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 |location||description|
 |:---|:---:|:---|
-|rcx	|=|| requested block size in 4K pageframes|
+|rcx	|=| requested block size in 4K pageframes|
 
 ## Return
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| clear on success, set if no available pageframes|
-|rax	|->|| first pageframe in block (physical address)|
-|rbx	|=|| allocated block size (see note)|
+|cf	|=| clear on success, set if no available pageframes|
+|rax	|->| first pageframe in block (physical address)|
+|rbx	|=| allocated block size (see note)|
 
 ## Side Effects
 
@@ -1443,7 +1443,7 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 |location||description|
 |:---|:---:|:---|
-|rax	|->|| pageframe (physical address)|
+|rax	|->| pageframe (physical address)|
 
 ## Return
 
@@ -1481,8 +1481,8 @@ None
 
 |location||description|
 |:---|:---:|:---|
-|cf	|=|| clear on success, set if no available pageframes|
-|rax	|->|| pageframe (physical address)|
+|cf	|=| clear on success, set if no available pageframes|
+|rax	|->| pageframe (physical address)|
 
 ## Side Effects
 
@@ -1510,8 +1510,8 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 |location||description|
 |:---|:---:|:---|
-|rax	|->|| pageframe (physical address)|
-|rbx	|=|| block size in 4K pageframes|
+|rax	|->| pageframe (physical address)|
+|rbx	|=| block size in 4K pageframes|
 
 ## Return
 
