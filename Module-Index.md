@@ -203,8 +203,8 @@ DEBUG_SERIAL macros are set to 1, respectively.
 
 ## Detail
 
-Because the jerk-offs who wrote the multiboot standard are WAAAY behind in
-the game.
+Because the folks who wrote the multiboot standard are WAAAY behind in the
+game.
 
 This sets up the state that multiboot compatible bootloaders _should_ set up
 for 64-bit images.
