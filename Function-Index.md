@@ -738,10 +738,15 @@ Part of Module [[Debug|module-index#module-debug]]
 ## Detail
 
 output looks like this:
+
 `xxxxxxxxxxxxxxxx yy yy yy (. . .) yy zzz...z`
+
 x - address
+
 y - hex data
+
 z - ascii data
+
 FIXME: will crash if address is bad
 
 
@@ -1028,6 +1033,7 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 This is for allocating regions of memory that do not have to be physically
 contiguous.
+
 The 'block size' parameter is only a polite suggestion.  This function may
 allocate less or possibly more than requested - check the return value! Rcx
 returns the original requested block size minus the number of blocks
@@ -1084,6 +1090,7 @@ Part of Module [[PMem|module-index#module-pmem]]
 
 The 'block size' parameter is only a polite suggestion.  This function may
 allocate more than requested, so check the return value!
+
 Unlike PMemAllocBlock, this will never allocate a block smaller than
 requested.  This is for allocating regions of memory that need to be
 physically contiguous.
