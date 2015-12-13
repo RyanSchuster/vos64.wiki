@@ -89,8 +89,6 @@ Handles CR, LF, and TAB
 
 ## Calls
 
-* [[ConsoleScroll|function-index#function-consolescroll]] - 
-* [[ConsoleUpdateCursor|function-index#function-consoleupdatecursor]] - 
 
 ## Called By
 
@@ -122,7 +120,6 @@ None
 
 ## Calls
 
-* [[ConsoleUpdateCursor|function-index#function-consoleupdatecursor]] - 
 
 ## Called By
 
@@ -423,7 +420,8 @@ Only present when built with %define TEST_BITMAP 1 in defs.h
 * [[BitmapRangeFind|function-index#function-bitmaprangefind]] -  Finds the first block of clear bits in a bitmap
 * [[BitmapRangeClear|function-index#function-bitmaprangeclear]] -  Clears a block of bits in a bitmap
 * [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
-* [[BitmapPrint|function-index#function-bitmapprint]] - 
+* [[DebugPrintHexQ|function-index#function-debugprinthexq]] -  Prints a (64-bit) qword in hex
+* [[DebugNewLine|function-index#function-debugnewline]] -  Puts the cursor on the next line
 
 ## Called By
 
@@ -659,7 +657,6 @@ Handles CR, LF, and TAB
 
 ## Called By
 
-* [[DebugPrintHex|function-index#function-debugprinthex]] - 
 * [[DebugCoreDump|function-index#function-debugcoredump]] -  Dumps a block of memory to the screen in hex/ascii
 * [[DebugRegComp|function-index#function-debugregcomp]] -  Compares two register snapshots
 * [[DebugPrint|function-index#function-debugprint]] -  Prints a null-terminated string, handling special chars
@@ -740,7 +737,7 @@ None
 
 * [[DebugCoreDump|function-index#function-debugcoredump]] -  Dumps a block of memory to the screen in hex/ascii
 * [[DebugRegComp|function-index#function-debugregcomp]] -  Compares two register snapshots
-* [[BitmapPrint|function-index#function-bitmapprint]] - 
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
 ---
 
@@ -1082,7 +1079,7 @@ None
 
 * [[DebugCoreDump|function-index#function-debugcoredump]] -  Dumps a block of memory to the screen in hex/ascii
 * [[DebugRegComp|function-index#function-debugregcomp]] -  Compares two register snapshots
-* [[BitmapPrint|function-index#function-bitmapprint]] - 
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
 ---
 
@@ -1274,7 +1271,6 @@ None
 
 ## Calls
 
-* [[PMemFindRegion|function-index#function-pmemfindregion]] - 
 * [[BitmapRangeClear|function-index#function-bitmaprangeclear]] -  Clears a block of bits in a bitmap
 
 ## Called By
@@ -1461,7 +1457,6 @@ None
 
 ## Calls
 
-* [[PMemFindRegion|function-index#function-pmemfindregion]] - 
 * [[BitmapBitClear|function-index#function-bitmapbitclear]] -  Clears a bit in a bitmap
 
 ## Called By
@@ -1533,7 +1528,6 @@ of PMemAllocBlock and PMemAllocContig are important.
 
 ## Calls
 
-* [[PMemFindRegion|function-index#function-pmemfindregion]] - 
 
 ## Called By
 
