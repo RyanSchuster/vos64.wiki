@@ -1,7 +1,7 @@
 # Contents
 
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
@@ -41,7 +41,7 @@ Debug module.
 
 # Module Bitmap
 
- routines for managing bitmaps used for allocation
+ Routines for managing bitmaps used for allocation
 
 ## Detail
 
@@ -61,12 +61,12 @@ Debug module.
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[No Module|module-index#module-no module]] - 
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ## Called By
 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
 
@@ -133,7 +133,7 @@ DEBUG_SERIAL macros are set to 1, respectively.
 
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[No Module|module-index#module-no module]] - 
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
 
@@ -207,7 +207,7 @@ in the lower 2MB of ram.
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 * [[Console|module-index#module-console]] -  Console output for out-of-band debugging
 * [[No Module|module-index#module-no module]] - 
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 
 ---
 
@@ -232,7 +232,7 @@ in the lower 2MB of ram.
 
 ## Calls
 
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
 * [[No Module|module-index#module-no module]] - 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 

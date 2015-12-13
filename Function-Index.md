@@ -5,7 +5,7 @@
   * [[ConsoleClrScr|function-index#function-consoleclrscr]] -  Clears console output and resets the cursor
   * [[ConsoleInit|function-index#function-consoleinit]] -  Sets up the console output
 
-* [[Bitmap|module-index#module-bitmap]] -  routines for managing bitmaps used for allocation
+* [[Bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
   * [[BitmapBitClear|function-index#function-bitmapbitclear]] -  Clears a bit in a bitmap
   * [[BitmapBitFind|function-index#function-bitmapbitfind]] -  Finds the first clear bit in a bitmap
   * [[BitmapRangeFind|function-index#function-bitmaprangefind]] -  Finds the first block of clear bits in a bitmap
