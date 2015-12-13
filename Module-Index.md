@@ -1,46 +1,57 @@
-#Module <Null Module>
+# Contents
 
-##Detail
+* [[|module-index#module-]] - 
+* [[bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+---
 
-##Functions
-
-
-##Calls
-* <Null Module> - 
+# Module 
 
 
-##Called By
-* <Null Module> - 
-* bitmap - routines for managing bitmaps used for allocation
+
+## Detail
 
 
-#Module bitmap
-routines for managing bitmaps used for allocation
-##Detail
 
-##Functions
-* BitmapBitClear - 
-Clears a bit in a bitmap
-* BitmapBitFind - 
-Finds the first clear bit in a bitmap
-* BitmapRangeFind - 
-Finds the first block of clear bits in a bitmap
-* BitmapRangeClear - 
-Clears a block of bits in a bitmap
-* BitmapBitSet - 
-Sets a bit in a bitmap
-* BitmapRangeSet - 
-Sets a block of bits in a bitmap
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Functions
 
 
-##Calls
-* <Null Module> - 
-* bitmap - routines for managing bitmaps used for allocation
+## Calls
+
+* [[|module-index#module-]] - 
+
+## Called By
+
+* [[|module-index#module-]] - 
+* [[bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+
+---
+
+# Module bitmap
+
+ Routines for managing bitmaps used for allocation
+
+## Detail
 
 
-##Called By
-* bitmap - routines for managing bitmaps used for allocation
 
+## Functions
+
+* [[BitmapBitClear|function-index#function-bitmapbitclear]] -  Clears a bit in a bitmap
+* [[BitmapBitFind|function-index#function-bitmapbitfind]] -  Finds the first clear bit in a bitmap
+* [[BitmapRangeFind|function-index#function-bitmaprangefind]] -  Finds the first block of clear bits in a bitmap
+* [[BitmapRangeClear|function-index#function-bitmaprangeclear]] -  Clears a block of bits in a bitmap
+* [[BitmapBitSet|function-index#function-bitmapbitset]] -  Sets a bit in a bitmap
+* [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
+
+## Calls
+
+* [[|module-index#module-]] - 
+* [[bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+
+## Called By
+
+* [[bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+
+---
 

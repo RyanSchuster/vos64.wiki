@@ -1,211 +1,207 @@
-* [<Null Module>](Module-Index#Module-<Null Module>)
-* [bitmap](Module-Index#Module-bitmap)
-  *[BitmapBitClear](#Function- BitmapBitClear)
-  *[BitmapBitFind](#Function- BitmapBitFind)
-  *[BitmapRangeFind](#Function- BitmapRangeFind)
-  *[BitmapRangeClear](#Function- BitmapRangeClear)
-  *[BitmapBitSet](#Function- BitmapBitSet)
-  *[BitmapRangeSet](#Function- BitmapRangeSet)
-  *[BitmapTest](#Function- BitmapTest)
-#Function BitmapBitClear
+# Contents
 
-Clears a bit in a bitmap
+* [[|module-index#module-]] - 
+* [[bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
+  * [[BitmapBitClear|function-index#function-bitmapbitclear]] -  Clears a bit in a bitmap
+  * [[BitmapBitFind|function-index#function-bitmapbitfind]] -  Finds the first clear bit in a bitmap
+  * [[BitmapRangeFind|function-index#function-bitmaprangefind]] -  Finds the first block of clear bits in a bitmap
+  * [[BitmapRangeClear|function-index#function-bitmaprangeclear]] -  Clears a block of bits in a bitmap
+  * [[BitmapBitSet|function-index#function-bitmapbitset]] -  Sets a bit in a bitmap
+  * [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
+  * [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
+---
 
-Part of Module bitmap
-##Pass
+# Function BitmapBitClear
 
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index to clear
-##Return
+Part of Module [[bitmap|module-index#module-bitmap]]
+
+ Clears a bit in a bitmap
+
+## Pass
+
+## Return
+
+## Side Effects
+
+## Detail
 
 none
-##Side Effects
-
-##Detail
-
-none
-##Calls
 
 
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Calls
 
 
-#Function BitmapBitFind
+## Called By
 
-Finds the first clear bit in a bitmap
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
-Part of Module bitmap
-##Pass
+---
 
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index to start search
-##Return
+# Function BitmapBitFind
 
-cf	= set if no free bits, clear otherwise
-rax	= bit index of found bit
-##Side Effects
+Part of Module [[bitmap|module-index#module-bitmap]]
 
-##Detail
+ Finds the first clear bit in a bitmap
+
+## Pass
+
+## Return
+
+## Side Effects
+
+## Detail
 
 The start bit index is 64-bit aligned before starting, so under some
 conditions it could return a bit before the start bit.  The start bit index
 parameter is intended to be taken as a hint to speed up scans by starting
 past a large group of ones, so this behavior is not treated as a bug.
-##Calls
 
 
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Calls
 
 
-#Function BitmapRangeFind
+## Called By
 
-Finds the first block of clear bits in a bitmap
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
-Part of Module bitmap
-##Pass
+---
 
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index to start search
-##Return
+# Function BitmapRangeFind
 
-cf	= set if no clear bits, clear otherwise
-rax	= bit index of first bit in found range
-rbx	= length of found range in bits
-##Side Effects
+Part of Module [[bitmap|module-index#module-bitmap]]
 
-##Detail
+ Finds the first block of clear bits in a bitmap
+
+## Pass
+
+## Return
+
+## Side Effects
+
+## Detail
 
 The 64-bit alignment of the start bit index that happens in BitmapBitFind
 does NOT occur in this function, as it could lead to an actual bug when this
 function is used to scan for a block of at least some minimum size.
-##Calls
 
 
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Calls
 
 
-#Function BitmapRangeClear
+## Called By
 
-Clears a block of bits in a bitmap
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
-Part of Module bitmap
-##Pass
+---
 
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index of first bit in range
-rbx	= length of range in bits
-##Return
+# Function BitmapRangeClear
 
-none
-##Side Effects
+Part of Module [[bitmap|module-index#module-bitmap]]
 
-##Detail
+ Clears a block of bits in a bitmap
 
-none
-##Calls
+## Pass
 
+## Return
 
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Side Effects
 
-
-#Function BitmapBitSet
-
-Sets a bit in a bitmap
-
-Part of Module bitmap
-##Pass
-
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index to set
-##Return
+## Detail
 
 none
-##Side Effects
-
-##Detail
-
-none
-##Calls
 
 
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Calls
 
 
-#Function BitmapRangeSet
+## Called By
 
-Sets a block of bits in a bitmap
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
-Part of Module bitmap
-##Pass
+---
 
-rsi	-> bitmap
-rcx	= bitmap size in qwords
-rax	= bit index of first bit in range
-rbx	= length of range in bits
-##Return
+# Function BitmapBitSet
 
-none
-##Side Effects
+Part of Module [[bitmap|module-index#module-bitmap]]
 
-##Detail
+ Sets a bit in a bitmap
+
+## Pass
+
+## Return
+
+## Side Effects
+
+## Detail
 
 none
-##Calls
 
 
-##Called By
-* BitmapTest - 
-Runs regression tests of bitmap functions
+## Calls
 
 
-#Function BitmapTest
+## Called By
 
-Runs regression tests of bitmap functions
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
 
-Part of Module bitmap
-##Pass
+---
+
+# Function BitmapRangeSet
+
+Part of Module [[bitmap|module-index#module-bitmap]]
+
+ Sets a block of bits in a bitmap
+
+## Pass
+
+## Return
+
+## Side Effects
+
+## Detail
 
 none
-##Return
 
-none
-##Side Effects
 
-##Detail
+## Calls
+
+
+## Called By
+
+* [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
+
+---
+
+# Function BitmapTest
+
+Part of Module [[bitmap|module-index#module-bitmap]]
+
+ Runs regression tests of bitmap functions
+
+## Pass
+
+## Return
+
+## Side Effects
+
+## Detail
 
 Only present when built with %define TEST_BITMAP 1 in defs.h
-##Calls
-* BitmapBitClear - 
-Clears a bit in a bitmap
-* DebugRegComp - 
-* BitmapBitSet - 
-Sets a bit in a bitmap
-* BitmapBitFind - 
-Finds the first clear bit in a bitmap
-* BitmapRangeFind - 
-Finds the first block of clear bits in a bitmap
-* BitmapRangeClear - 
-Clears a block of bits in a bitmap
-* BitmapRangeSet - 
-Sets a block of bits in a bitmap
-* BitmapPrint - 
 
 
-##Called By
+## Calls
 
+* [[BitmapBitClear|function-index#function-bitmapbitclear]] -  Clears a bit in a bitmap
+* [[DebugRegComp|function-index#function-debugregcomp]] - 
+* [[BitmapBitSet|function-index#function-bitmapbitset]] -  Sets a bit in a bitmap
+* [[BitmapBitFind|function-index#function-bitmapbitfind]] -  Finds the first clear bit in a bitmap
+* [[BitmapRangeFind|function-index#function-bitmaprangefind]] -  Finds the first block of clear bits in a bitmap
+* [[BitmapRangeClear|function-index#function-bitmaprangeclear]] -  Clears a block of bits in a bitmap
+* [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
+* [[BitmapPrint|function-index#function-bitmapprint]] - 
+
+## Called By
+
+
+---
 
