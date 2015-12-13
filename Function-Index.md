@@ -621,6 +621,7 @@ None
 
 ## Calls
 
+* [[DebugPutChar|function-index#function-debugputchar]] -  Prints a character, handling special characters
 
 ## Called By
 
@@ -665,6 +666,10 @@ Handles CR, LF, and TAB
 * [[DebugPrint|function-index#function-debugprint]] -  Prints a null-terminated string, handling special chars
 * [[DebugNewLine|function-index#function-debugnewline]] -  Puts the cursor on the next line
 * [[DebugPutRaw|function-index#function-debugputraw]] -  Prints a character, not handling special characters
+* [[DebugPrintHexQ|function-index#function-debugprinthexq]] -  Prints a (64-bit) qword in hex
+* [[DebugPrintHexB|function-index#function-debugprinthexb]] -  Prints a (8-bit) byte in hex
+* [[DebugPrintHexD|function-index#function-debugprinthexd]] -  Prints a (32-bit) dword in hex
+* [[DebugPrintHexW|function-index#function-debugprinthexw]] -  Prints a (16-bit) word in hex
 
 ---
 
@@ -735,6 +740,7 @@ None
 
 ## Calls
 
+* [[DebugPutChar|function-index#function-debugputchar]] -  Prints a character, handling special characters
 
 ## Called By
 
@@ -802,6 +808,7 @@ None
 
 ## Calls
 
+* [[DebugPutChar|function-index#function-debugputchar]] -  Prints a character, handling special characters
 
 ## Called By
 
@@ -834,6 +841,7 @@ None
 
 ## Calls
 
+* [[DebugPutChar|function-index#function-debugputchar]] -  Prints a character, handling special characters
 
 ## Called By
 
@@ -1149,6 +1157,7 @@ None
 
 ## Called By
 
+* [[StraponEntry|function-index#function-straponentry]] -  Entry point for the 32-bit to 64-bit stage
 
 ---
 
@@ -1275,6 +1284,7 @@ entry point of the kernel proper (Entry).
 
 ## Calls
 
+* [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
 
 ## Called By
 

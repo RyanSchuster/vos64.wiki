@@ -150,6 +150,7 @@ DEBUG_SERIAL macros are set to 1, respectively.
 
 ## Called By
 
+* [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
 
 ---
 
@@ -198,6 +199,7 @@ in the lower 2MB of ram.
 
 ## Calls
 
+* [[Entry|module-index#module-entry]] - 
 
 ## Called By
 
