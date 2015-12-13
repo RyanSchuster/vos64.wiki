@@ -1,6 +1,7 @@
 # Contents
 
 * [[|module-index#module-]] - 
+
 * [[bitmap|module-index#module-bitmap]] -  Routines for managing bitmaps used for allocation
   * [[BitmapBitClear|function-index#function-bitmapbitclear]] -  Clears a bit in a bitmap
   * [[BitmapBitFind|function-index#function-bitmapbitfind]] -  Finds the first clear bit in a bitmap
@@ -9,6 +10,7 @@
   * [[BitmapBitSet|function-index#function-bitmapbitset]] -  Sets a bit in a bitmap
   * [[BitmapRangeSet|function-index#function-bitmaprangeset]] -  Sets a block of bits in a bitmap
   * [[BitmapTest|function-index#function-bitmaptest]] -  Runs regression tests of bitmap functions
+
 ---
 
 # Function BitmapBitClear
