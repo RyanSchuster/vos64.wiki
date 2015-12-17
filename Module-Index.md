@@ -7,8 +7,8 @@
 * [[Paging|module-index#module-paging]] -  Interface to the hardware paging mechanism
 * [[Debug|module-index#module-debug]] -  Useful routines for debugging
 * [[Entry|module-index#module-entry]] - 
-* [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
 * [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
+* [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
 * [[Layout|module-index#module-layout]] - 
 * [[PMem|module-index#module-pmem]] -  Physical memory (pageframe) allocator
 
@@ -154,29 +154,6 @@ DEBUG_SERIAL macros are set to 1, respectively.
 
 ---
 
-# Module Serial
-
- Serial port output for out-of-band debugging
-
-## Detail
-
-
-
-## Functions
-
-* [[SerialInit|function-index#function-serialinit]] -  Sets up the serial port for output
-* [[SerialPutChar|function-index#function-serialputchar]] -  Writes a character to the serial port, handling special characters
-* [[SerialClrScr|function-index#function-serialclrscr]] -  Records that a screen clear happened
-
-## Calls
-
-
-## Called By
-
-* [[Debug|module-index#module-debug]] -  Useful routines for debugging
-
----
-
 # Module Strapon
 
  32-bit to 64-bit bootstrap code
@@ -203,6 +180,29 @@ in the lower 2MB of ram.
 
 ## Called By
 
+
+---
+
+# Module Serial
+
+ Serial port output for out-of-band debugging
+
+## Detail
+
+
+
+## Functions
+
+* [[SerialInit|function-index#function-serialinit]] -  Sets up the serial port for output
+* [[SerialPutChar|function-index#function-serialputchar]] -  Writes a character to the serial port, handling special characters
+* [[SerialClrScr|function-index#function-serialclrscr]] -  Records that a screen clear happened
+
+## Calls
+
+
+## Called By
+
+* [[Debug|module-index#module-debug]] -  Useful routines for debugging
 
 ---
 

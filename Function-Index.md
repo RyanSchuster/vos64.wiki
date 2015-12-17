@@ -43,13 +43,13 @@
 * [[Entry|module-index#module-entry]] - 
   * [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
 
+* [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
+  * [[StraponEntry|function-index#function-straponentry]] -  Entry point for the 32-bit to 64-bit stage
+
 * [[Serial|module-index#module-serial]] -  Serial port output for out-of-band debugging
   * [[SerialInit|function-index#function-serialinit]] -  Sets up the serial port for output
   * [[SerialPutChar|function-index#function-serialputchar]] -  Writes a character to the serial port, handling special characters
   * [[SerialClrScr|function-index#function-serialclrscr]] -  Records that a screen clear happened
-
-* [[Strapon|module-index#module-strapon]] -  32-bit to 64-bit bootstrap code
-  * [[StraponEntry|function-index#function-straponentry]] -  Entry point for the 32-bit to 64-bit stage
 
 * [[Layout|module-index#module-layout]] - 
 
@@ -1161,6 +1161,39 @@ None
 
 ---
 
+# Function StraponEntry
+
+Part of Module [[Strapon|module-index#module-strapon]]
+
+ Entry point for the 32-bit to 64-bit stage
+
+## Pass
+
+None
+
+## Return
+
+* Doesn't return
+
+## Side Effects
+
+None
+
+## Detail
+
+Sets up some temporary paging structures, enters long mode, and jumps to the
+entry point of the kernel proper (Entry).
+
+
+## Calls
+
+* [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
+
+## Called By
+
+
+---
+
 # Function SerialInit
 
 Part of Module [[Serial|module-index#module-serial]]
@@ -1255,39 +1288,6 @@ None
 ## Called By
 
 * [[DebugClrScr|function-index#function-debugclrscr]] -  Clears the screen and resets the cursor (if using console debugging)
-
----
-
-# Function StraponEntry
-
-Part of Module [[Strapon|module-index#module-strapon]]
-
- Entry point for the 32-bit to 64-bit stage
-
-## Pass
-
-None
-
-## Return
-
-* Doesn't return
-
-## Side Effects
-
-None
-
-## Detail
-
-Sets up some temporary paging structures, enters long mode, and jumps to the
-entry point of the kernel proper (Entry).
-
-
-## Calls
-
-* [[Entry|function-index#function-entry]] -  Entry point for the kernel proper
-
-## Called By
-
 
 ---
 
