@@ -4,6 +4,7 @@
 * yasm 1.3.0 (with modifications, see below)
 * GNU ld 2.24
 * grub-mkrescue 2.02b2
+* VMWare Player 7.1.0 build-2496824
 * python 2.7.6 (for out-of-band scripts - not part of the build process itself)
 
 The sauce is written in x86_64 assembly in intel syntax with NASM precompiler syntax. Building with NASM has not been tested - only YASM has been used.
@@ -28,6 +29,6 @@ will delete the binary and all object files, and
 
 `make install`
 
-will generate a bootable cd image with the contents of the media/cd/iso/ directory. It will output media/cd/vos_boot_cd.iso
+will generate a bootable cd image with the contents of the media/cd/iso/ directory. It will output media/cd/vos_boot_cd.iso.  It has currently only been tested with VMWare Player 7.
 
 GRUB at the time of writing (2.02b2) likes to choke on 64-bit elf files. It's entirely possible, and in fact likely, that it's my fault for doing something wrong. That being said, I haven't been able to get it to load, and the multiboot standard hasn't been updated to the amd64 arch anyway, so the final output binary is in elf32-i386 format. The 64-bit code is still linked-in just fine, but good luck debugging without a proper symbol table.
