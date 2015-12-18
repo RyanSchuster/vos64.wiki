@@ -22,6 +22,6 @@ Code style guide
 
 Source tree
 
-Module call graph
+[[Module Index]]
 
-Function call graph
+[[Function Index]]
