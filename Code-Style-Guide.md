@@ -112,7 +112,7 @@
 	; module: ModName
 	
 	
-	%include "<modname.inc>"
+	%include "<modname>.inc"
 	
 	%include "<...>"
 	<...>
