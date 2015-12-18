@@ -10,7 +10,7 @@ The goal of VOS is to be more unix than Unix.
 
 [[Build Toolchain and Process]]
 
-Code structure and terminology
+[[Code Structure and Terminology]]
 
 [[Repo Organization]]
 
