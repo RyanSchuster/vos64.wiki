@@ -69,6 +69,9 @@
 	;
 	; Block comments (pass, return, sideeffects, and detail) are terminated by a
 	; line containing only a "/".
+	;
+	; Put function documentation above the label in the asm file for internal
+	; functions.
 	; /
 	;------------------------------------------------------------------------------
 	[extern FuncName]	; (Put function docs above the `extern` in module inc files)
@@ -81,8 +84,6 @@
 
 
 	%endif ;__<MODNAME>_INC__
-
-FuncName:			; (Put function docs above the function label for internal functions)
 
 # ASM Module Files
 
