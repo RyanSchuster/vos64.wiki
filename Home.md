@@ -14,7 +14,7 @@ The goal of VOS is to be more unix than Unix.
 
 [[Repo Organization]]
 
-Code style guide
+[[Code Style Guide]]
 
 ## Documentation
 
