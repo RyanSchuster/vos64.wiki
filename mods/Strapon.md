@@ -20,11 +20,11 @@ in the lower 2MB of ram.
 
 ## Public Functions:
 
-* [StraponEntry](funcs/StraponEntry.md) - Entry point for the 32-bit to 64-bit stage
+* [StraponEntry](StraponEntry) - Entry point for the 32-bit to 64-bit stage
 
 ## Modules called by Strapon
 
-* [Entry](mods/Entry.md) - 
+* [Entry](Entry) - 
 
 ## Modules that call Strapon
 

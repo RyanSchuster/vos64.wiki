@@ -1,4 +1,4 @@
-# Function [Serial](mods/Serial.md).SerialPutChar
+# Function [Serial](Serial).SerialPutChar
 
 Writes a character to the serial port, handling special characters
 
@@ -30,5 +30,5 @@ None
 
 ## Functions that call SerialPutChar
 
-* [DebugPutChar](funcs/DebugPutChar.md) - Prints a character, handling special characters
+* [DebugPutChar](DebugPutChar) - Prints a character, handling special characters
 

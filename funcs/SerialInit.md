@@ -1,4 +1,4 @@
-# Function [Serial](mods/Serial.md).SerialInit
+# Function [Serial](Serial).SerialInit
 
 Sets up the serial port for output
 
@@ -28,5 +28,5 @@ None
 
 ## Functions that call SerialInit
 
-* [DebugInit](funcs/DebugInit.md) - Sets up debug printing and sets up the breakpoint handler
+* [DebugInit](DebugInit) - Sets up debug printing and sets up the breakpoint handler
 

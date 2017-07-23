@@ -1,4 +1,4 @@
-# Function [Entry](mods/Entry.md).Entry
+# Function [Entry](Entry).Entry
 
 Entry point for the kernel proper
 
@@ -24,10 +24,10 @@ None
 
 ## Functions called by Entry
 
-* [PMemInit](funcs/PMemInit.md) - Sets up the pageframe allocaor
-* [DebugInit](funcs/DebugInit.md) - Sets up debug printing and sets up the breakpoint handler
+* [PMemInit](PMemInit) - Sets up the pageframe allocaor
+* [DebugInit](DebugInit) - Sets up debug printing and sets up the breakpoint handler
 
 ## Functions that call Entry
 
-* [StraponEntry](funcs/StraponEntry.md) - Entry point for the 32-bit to 64-bit stage
+* [StraponEntry](StraponEntry) - Entry point for the 32-bit to 64-bit stage
 

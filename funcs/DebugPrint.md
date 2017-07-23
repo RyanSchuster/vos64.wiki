@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrint
+# Function [Debug](Debug).DebugPrint
 
 Prints a null-terminated string, handling special chars
 
@@ -26,10 +26,10 @@ None
 
 ## Functions called by DebugPrint
 
-* [DebugPutChar](funcs/DebugPutChar.md) - Prints a character, handling special characters
+* [DebugPutChar](DebugPutChar) - Prints a character, handling special characters
 
 ## Functions that call DebugPrint
 
-* [DebugMotherfuck](funcs/DebugMotherfuck.md) - I AM A MOTHERFUCKER
-* [DebugRegComp](funcs/DebugRegComp.md) - Compares two register snapshots
+* [DebugMotherfuck](DebugMotherfuck) - I AM A MOTHERFUCKER
+* [DebugRegComp](DebugRegComp) - Compares two register snapshots
 

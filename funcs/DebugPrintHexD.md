@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintHexD
+# Function [Debug](Debug).DebugPrintHexD
 
 Prints a (32-bit) dword in hex
 
@@ -26,9 +26,9 @@ None
 
 ## Functions called by DebugPrintHexD
 
-* [DebugPrintHex](funcs/DebugPrintHex.md) - Internally called by DebugPrintHex[B|W|D|Q]
+* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
 
 ## Functions that call DebugPrintHexD
 
-* [DebugRegComp](funcs/DebugRegComp.md) - Compares two register snapshots
+* [DebugRegComp](DebugRegComp) - Compares two register snapshots
 

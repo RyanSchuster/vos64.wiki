@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapRangeFind
+# Function [Bitmap](Bitmap).BitmapRangeFind
 
 Finds the first block of clear bits in a bitmap
 
@@ -38,5 +38,5 @@ None
 
 ## Functions that call BitmapRangeFind
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
 

@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugMotherfuck
+# Function [Debug](Debug).DebugMotherfuck
 
 I AM A MOTHERFUCKER
 
@@ -25,7 +25,7 @@ None
 
 ## Functions called by DebugMotherfuck
 
-* [DebugPrint](funcs/DebugPrint.md) - Prints a null-terminated string, handling special chars
+* [DebugPrint](DebugPrint) - Prints a null-terminated string, handling special chars
 
 ## Functions that call DebugMotherfuck
 

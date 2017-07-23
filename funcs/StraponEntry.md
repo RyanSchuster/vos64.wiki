@@ -1,4 +1,4 @@
-# Function [Strapon](mods/Strapon.md).StraponEntry
+# Function [Strapon](Strapon).StraponEntry
 
 Entry point for the 32-bit to 64-bit stage
 
@@ -26,8 +26,8 @@ None
 
 ## Functions called by StraponEntry
 
-* [StraponMapPage](funcs/StraponMapPage.md) - Maps a 2M pageframe into virtual memory
-* [Entry](funcs/Entry.md) - Entry point for the kernel proper
+* [StraponMapPage](StraponMapPage) - Maps a 2M pageframe into virtual memory
+* [Entry](Entry) - Entry point for the kernel proper
 
 ## Functions that call StraponEntry
 

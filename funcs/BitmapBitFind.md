@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapBitFind
+# Function [Bitmap](Bitmap).BitmapBitFind
 
 Finds the first clear bit in a bitmap
 
@@ -38,5 +38,5 @@ None
 
 ## Functions that call BitmapBitFind
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
 

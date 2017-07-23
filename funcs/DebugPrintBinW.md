@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintBinW
+# Function [Debug](Debug).DebugPrintBinW
 
 Prints a (16-bit) word in binary
 
@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintBinW
 
-* [DebugPrintBin](funcs/DebugPrintBin.md) - Internally called by DebugPrintBin[B|W|D|Q]
+* [DebugPrintBin](DebugPrintBin) - Internally called by DebugPrintBin[B|W|D|Q]
 
 ## Functions that call DebugPrintBinW
 

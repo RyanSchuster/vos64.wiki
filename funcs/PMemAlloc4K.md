@@ -1,4 +1,4 @@
-# Function [PMem](mods/PMem.md).PMemAlloc4K
+# Function [PMem](PMem).PMemAlloc4K
 
 Allocates a 4kB pageframe
 

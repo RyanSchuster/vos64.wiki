@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugCoreDump
+# Function [Debug](Debug).DebugCoreDump
 
 Dumps a block of memory to the screen in hex/ascii
 
@@ -38,11 +38,11 @@ None
 
 ## Functions called by DebugCoreDump
 
-* [DebugNewLine](funcs/DebugNewLine.md) - Puts the cursor on the next line
-* [DebugPutChar](funcs/DebugPutChar.md) - Prints a character, handling special characters
-* [DebugPutRaw](funcs/DebugPutRaw.md) - Prints a character, not handling special characters
-* [DebugPrintHexB](funcs/DebugPrintHexB.md) - Prints a (8-bit) byte in hex
-* [DebugPrintHexQ](funcs/DebugPrintHexQ.md) - Prints a (64-bit) qword in hex
+* [DebugNewLine](DebugNewLine) - Puts the cursor on the next line
+* [DebugPutChar](DebugPutChar) - Prints a character, handling special characters
+* [DebugPutRaw](DebugPutRaw) - Prints a character, not handling special characters
+* [DebugPrintHexB](DebugPrintHexB) - Prints a (8-bit) byte in hex
+* [DebugPrintHexQ](DebugPrintHexQ) - Prints a (64-bit) qword in hex
 
 ## Functions that call DebugCoreDump
 

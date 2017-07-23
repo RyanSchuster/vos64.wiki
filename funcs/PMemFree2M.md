@@ -1,4 +1,4 @@
-# Function [PMem](mods/PMem.md).PMemFree2M
+# Function [PMem](PMem).PMemFree2M
 
 Frees a 2MB pageframe
 
@@ -26,8 +26,8 @@ None
 
 ## Functions called by PMemFree2M
 
-* [BitmapRangeClear](funcs/BitmapRangeClear.md) - Clears a block of bits in a bitmap
-* [PMemFindRegion](funcs/PMemFindRegion.md) - Finds a region?
+* [BitmapRangeClear](BitmapRangeClear) - Clears a block of bits in a bitmap
+* [PMemFindRegion](PMemFindRegion) - Finds a region?
 
 ## Functions that call PMemFree2M
 

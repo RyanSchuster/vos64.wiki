@@ -12,12 +12,12 @@
 
 ## Public Functions:
 
-* [Entry](funcs/Entry.md) - Entry point for the kernel proper
+* [Entry](Entry) - Entry point for the kernel proper
 
 ## Modules called by Entry
 
-* [Debug](mods/Debug.md) - Useful routines for debugging
-* [PMem](mods/PMem.md) - Physical memory (pageframe) allocator
+* [Debug](Debug) - Useful routines for debugging
+* [PMem](PMem) - Physical memory (pageframe) allocator
 
 ## Modules that call Entry
 

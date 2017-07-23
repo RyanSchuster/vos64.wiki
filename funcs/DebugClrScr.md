@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugClrScr
+# Function [Debug](Debug).DebugClrScr
 
 Clears the screen and resets the cursor (if using console debugging)
 
@@ -24,8 +24,8 @@ None
 
 ## Functions called by DebugClrScr
 
-* [ConsoleClrScr](funcs/ConsoleClrScr.md) - Clears console output and resets the cursor
-* [SerialClrScr](funcs/SerialClrScr.md) - Records that a screen clear happened
+* [ConsoleClrScr](ConsoleClrScr) - Clears console output and resets the cursor
+* [SerialClrScr](SerialClrScr) - Records that a screen clear happened
 
 ## Functions that call DebugClrScr
 

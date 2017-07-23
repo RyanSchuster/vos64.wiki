@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugRegComp
+# Function [Debug](Debug).DebugRegComp
 
 Compares two register snapshots
 
@@ -30,13 +30,13 @@ None
 
 ## Functions called by DebugRegComp
 
-* [DebugPrint](funcs/DebugPrint.md) - Prints a null-terminated string, handling special chars
-* [DebugNewLine](funcs/DebugNewLine.md) - Puts the cursor on the next line
-* [DebugPutChar](funcs/DebugPutChar.md) - Prints a character, handling special characters
-* [DebugPrintHexD](funcs/DebugPrintHexD.md) - Prints a (32-bit) dword in hex
-* [DebugPrintHexQ](funcs/DebugPrintHexQ.md) - Prints a (64-bit) qword in hex
+* [DebugPrint](DebugPrint) - Prints a null-terminated string, handling special chars
+* [DebugNewLine](DebugNewLine) - Puts the cursor on the next line
+* [DebugPutChar](DebugPutChar) - Prints a character, handling special characters
+* [DebugPrintHexD](DebugPrintHexD) - Prints a (32-bit) dword in hex
+* [DebugPrintHexQ](DebugPrintHexQ) - Prints a (64-bit) qword in hex
 
 ## Functions that call DebugRegComp
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
 

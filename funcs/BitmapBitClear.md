@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapBitClear
+# Function [Bitmap](Bitmap).BitmapBitClear
 
 Clears a bit in a bitmap
 
@@ -31,6 +31,6 @@ None
 
 ## Functions that call BitmapBitClear
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
-* [PMemFree4K](funcs/PMemFree4K.md) - Frees a 4kB pageframe
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
+* [PMemFree4K](PMemFree4K) - Frees a 4kB pageframe
 

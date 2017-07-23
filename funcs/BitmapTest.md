@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapTest
+# Function [Bitmap](Bitmap).BitmapTest
 
 Runs regression tests of bitmap functions
 
@@ -25,14 +25,14 @@ None
 
 ## Functions called by BitmapTest
 
-* [BitmapBitSet](funcs/BitmapBitSet.md) - Sets a bit in a bitmap
-* [BitmapBitClear](funcs/BitmapBitClear.md) - Clears a bit in a bitmap
-* [BitmapBitFind](funcs/BitmapBitFind.md) - Finds the first clear bit in a bitmap
-* [BitmapRangeSet](funcs/BitmapRangeSet.md) - Sets a block of bits in a bitmap
-* [BitmapRangeClear](funcs/BitmapRangeClear.md) - Clears a block of bits in a bitmap
-* [BitmapRangeFind](funcs/BitmapRangeFind.md) - Finds the first block of clear bits in a bitmap
-* [BitmapPrint](funcs/BitmapPrint.md) - Prints bitmap contents for debugging
-* [DebugRegComp](funcs/DebugRegComp.md) - Compares two register snapshots
+* [BitmapBitSet](BitmapBitSet) - Sets a bit in a bitmap
+* [BitmapBitClear](BitmapBitClear) - Clears a bit in a bitmap
+* [BitmapBitFind](BitmapBitFind) - Finds the first clear bit in a bitmap
+* [BitmapRangeSet](BitmapRangeSet) - Sets a block of bits in a bitmap
+* [BitmapRangeClear](BitmapRangeClear) - Clears a block of bits in a bitmap
+* [BitmapRangeFind](BitmapRangeFind) - Finds the first block of clear bits in a bitmap
+* [BitmapPrint](BitmapPrint) - Prints bitmap contents for debugging
+* [DebugRegComp](DebugRegComp) - Compares two register snapshots
 
 ## Functions that call BitmapTest
 

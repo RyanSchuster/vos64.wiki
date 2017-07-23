@@ -1,4 +1,4 @@
-# Function [PMem](mods/PMem.md).PMemAllocBlock
+# Function [PMem](PMem).PMemAllocBlock
 
 Allocates a block of physical pageframes
 

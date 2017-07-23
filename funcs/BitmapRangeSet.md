@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapRangeSet
+# Function [Bitmap](Bitmap).BitmapRangeSet
 
 Sets a block of bits in a bitmap
 
@@ -32,5 +32,5 @@ None
 
 ## Functions that call BitmapRangeSet
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
 

@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintHexB
+# Function [Debug](Debug).DebugPrintHexB
 
 Prints a (8-bit) byte in hex
 
@@ -26,9 +26,9 @@ None
 
 ## Functions called by DebugPrintHexB
 
-* [DebugPrintHex](funcs/DebugPrintHex.md) - Internally called by DebugPrintHex[B|W|D|Q]
+* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
 
 ## Functions that call DebugPrintHexB
 
-* [DebugCoreDump](funcs/DebugCoreDump.md) - Dumps a block of memory to the screen in hex/ascii
+* [DebugCoreDump](DebugCoreDump) - Dumps a block of memory to the screen in hex/ascii
 

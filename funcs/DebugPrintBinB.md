@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintBinB
+# Function [Debug](Debug).DebugPrintBinB
 
 Prints a (8-bit) byte in binary
 
@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintBinB
 
-* [DebugPrintBin](funcs/DebugPrintBin.md) - Internally called by DebugPrintBin[B|W|D|Q]
+* [DebugPrintBin](DebugPrintBin) - Internally called by DebugPrintBin[B|W|D|Q]
 
 ## Functions that call DebugPrintBinB
 

@@ -1,4 +1,4 @@
-# Function [Console](mods/Console.md).ConsolePutChar
+# Function [Console](Console).ConsolePutChar
 
 Writes a character, handling special characters
 
@@ -27,10 +27,10 @@ None
 
 ## Functions called by ConsolePutChar
 
-* [ConsoleScroll](funcs/ConsoleScroll.md) - Scrolls the console output by one line
-* [ConsoleUpdateCursor](funcs/ConsoleUpdateCursor.md) - Updates the blinky hardware cursor
+* [ConsoleScroll](ConsoleScroll) - Scrolls the console output by one line
+* [ConsoleUpdateCursor](ConsoleUpdateCursor) - Updates the blinky hardware cursor
 
 ## Functions that call ConsolePutChar
 
-* [DebugPutChar](funcs/DebugPutChar.md) - Prints a character, handling special characters
+* [DebugPutChar](DebugPutChar) - Prints a character, handling special characters
 

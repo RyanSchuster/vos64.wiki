@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugInit
+# Function [Debug](Debug).DebugInit
 
 Sets up debug printing and sets up the breakpoint handler
 
@@ -25,10 +25,10 @@ None
 
 ## Functions called by DebugInit
 
-* [ConsoleInit](funcs/ConsoleInit.md) - Sets up the console output
-* [SerialInit](funcs/SerialInit.md) - Sets up the serial port for output
+* [ConsoleInit](ConsoleInit) - Sets up the console output
+* [SerialInit](SerialInit) - Sets up the serial port for output
 
 ## Functions that call DebugInit
 
-* [Entry](funcs/Entry.md) - Entry point for the kernel proper
+* [Entry](Entry) - Entry point for the kernel proper
 

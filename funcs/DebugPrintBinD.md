@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintBinD
+# Function [Debug](Debug).DebugPrintBinD
 
 Prints a (32-bit) dword in binary
 
@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintBinD
 
-* [DebugPrintBin](funcs/DebugPrintBin.md) - Internally called by DebugPrintBin[B|W|D|Q]
+* [DebugPrintBin](DebugPrintBin) - Internally called by DebugPrintBin[B|W|D|Q]
 
 ## Functions that call DebugPrintBinD
 

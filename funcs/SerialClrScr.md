@@ -1,4 +1,4 @@
-# Function [Serial](mods/Serial.md).SerialClrScr
+# Function [Serial](Serial).SerialClrScr
 
 Records that a screen clear happened
 
@@ -27,5 +27,5 @@ None
 
 ## Functions that call SerialClrScr
 
-* [DebugClrScr](funcs/DebugClrScr.md) - Clears the screen and resets the cursor (if using console debugging)
+* [DebugClrScr](DebugClrScr) - Clears the screen and resets the cursor (if using console debugging)
 

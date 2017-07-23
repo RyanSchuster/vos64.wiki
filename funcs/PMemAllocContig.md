@@ -1,4 +1,4 @@
-# Function [PMem](mods/PMem.md).PMemAllocContig
+# Function [PMem](PMem).PMemAllocContig
 
 Allocates a block of physical pageframes
 

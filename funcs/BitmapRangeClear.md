@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapRangeClear
+# Function [Bitmap](Bitmap).BitmapRangeClear
 
 Clears a block of bits in a bitmap
 
@@ -32,6 +32,6 @@ None
 
 ## Functions that call BitmapRangeClear
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
-* [PMemFree2M](funcs/PMemFree2M.md) - Frees a 2MB pageframe
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
+* [PMemFree2M](PMemFree2M) - Frees a 2MB pageframe
 

@@ -1,4 +1,4 @@
-# Function [PMem](mods/PMem.md).PMemFree4K
+# Function [PMem](PMem).PMemFree4K
 
 Frees a 4kB pageframe
 
@@ -26,8 +26,8 @@ None
 
 ## Functions called by PMemFree4K
 
-* [BitmapBitClear](funcs/BitmapBitClear.md) - Clears a bit in a bitmap
-* [PMemFindRegion](funcs/PMemFindRegion.md) - Finds a region?
+* [BitmapBitClear](BitmapBitClear) - Clears a bit in a bitmap
+* [PMemFindRegion](PMemFindRegion) - Finds a region?
 
 ## Functions that call PMemFree4K
 

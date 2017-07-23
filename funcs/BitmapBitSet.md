@@ -1,4 +1,4 @@
-# Function [Bitmap](mods/Bitmap.md).BitmapBitSet
+# Function [Bitmap](Bitmap).BitmapBitSet
 
 Sets a bit in a bitmap
 
@@ -31,5 +31,5 @@ None
 
 ## Functions that call BitmapBitSet
 
-* [BitmapTest](funcs/BitmapTest.md) - Runs regression tests of bitmap functions
+* [BitmapTest](BitmapTest) - Runs regression tests of bitmap functions
 

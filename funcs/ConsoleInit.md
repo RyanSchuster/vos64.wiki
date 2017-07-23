@@ -1,4 +1,4 @@
-# Function [Console](mods/Console.md).ConsoleInit
+# Function [Console](Console).ConsoleInit
 
 Sets up the console output
 
@@ -24,9 +24,9 @@ None
 
 ## Functions called by ConsoleInit
 
-* [ConsoleClrScr](funcs/ConsoleClrScr.md) - Clears console output and resets the cursor
+* [ConsoleClrScr](ConsoleClrScr) - Clears console output and resets the cursor
 
 ## Functions that call ConsoleInit
 
-* [DebugInit](funcs/DebugInit.md) - Sets up debug printing and sets up the breakpoint handler
+* [DebugInit](DebugInit) - Sets up debug printing and sets up the breakpoint handler
 

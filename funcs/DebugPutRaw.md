@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPutRaw
+# Function [Debug](Debug).DebugPutRaw
 
 Prints a character, not handling special characters
 
@@ -27,9 +27,9 @@ None
 
 ## Functions called by DebugPutRaw
 
-* [DebugPutChar](funcs/DebugPutChar.md) - Prints a character, handling special characters
+* [DebugPutChar](DebugPutChar) - Prints a character, handling special characters
 
 ## Functions that call DebugPutRaw
 
-* [DebugCoreDump](funcs/DebugCoreDump.md) - Dumps a block of memory to the screen in hex/ascii
+* [DebugCoreDump](DebugCoreDump) - Dumps a block of memory to the screen in hex/ascii
 

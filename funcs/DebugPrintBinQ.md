@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintBinQ
+# Function [Debug](Debug).DebugPrintBinQ
 
 Prints a (64-bit) qword in binary
 
@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintBinQ
 
-* [DebugPrintBin](funcs/DebugPrintBin.md) - Internally called by DebugPrintBin[B|W|D|Q]
+* [DebugPrintBin](DebugPrintBin) - Internally called by DebugPrintBin[B|W|D|Q]
 
 ## Functions that call DebugPrintBinQ
 

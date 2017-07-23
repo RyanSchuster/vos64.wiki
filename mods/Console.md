@@ -14,9 +14,9 @@ Debug module.
 
 ## Public Functions:
 
-* [ConsoleInit](funcs/ConsoleInit.md) - Sets up the console output
-* [ConsolePutChar](funcs/ConsolePutChar.md) - Writes a character, handling special characters
-* [ConsoleClrScr](funcs/ConsoleClrScr.md) - Clears console output and resets the cursor
+* [ConsoleInit](ConsoleInit) - Sets up the console output
+* [ConsolePutChar](ConsolePutChar) - Writes a character, handling special characters
+* [ConsoleClrScr](ConsoleClrScr) - Clears console output and resets the cursor
 
 ## Modules called by Console
 

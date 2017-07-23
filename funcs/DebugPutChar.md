@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPutChar
+# Function [Debug](Debug).DebugPutChar
 
 Prints a character, handling special characters
 
@@ -27,15 +27,15 @@ None
 
 ## Functions called by DebugPutChar
 
-* [ConsolePutChar](funcs/ConsolePutChar.md) - Writes a character, handling special characters
-* [SerialPutChar](funcs/SerialPutChar.md) - Writes a character to the serial port, handling special characters
+* [ConsolePutChar](ConsolePutChar) - Writes a character, handling special characters
+* [SerialPutChar](SerialPutChar) - Writes a character to the serial port, handling special characters
 
 ## Functions that call DebugPutChar
 
-* [DebugPrint](funcs/DebugPrint.md) - Prints a null-terminated string, handling special chars
-* [DebugNewLine](funcs/DebugNewLine.md) - Puts the cursor on the next line
-* [DebugPutRaw](funcs/DebugPutRaw.md) - Prints a character, not handling special characters
-* [DebugCoreDump](funcs/DebugCoreDump.md) - Dumps a block of memory to the screen in hex/ascii
-* [DebugRegComp](funcs/DebugRegComp.md) - Compares two register snapshots
-* [DebugPrintHex](funcs/DebugPrintHex.md) - Internally called by DebugPrintHex[B|W|D|Q]
+* [DebugPrint](DebugPrint) - Prints a null-terminated string, handling special chars
+* [DebugNewLine](DebugNewLine) - Puts the cursor on the next line
+* [DebugPutRaw](DebugPutRaw) - Prints a character, not handling special characters
+* [DebugCoreDump](DebugCoreDump) - Dumps a block of memory to the screen in hex/ascii
+* [DebugRegComp](DebugRegComp) - Compares two register snapshots
+* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
 

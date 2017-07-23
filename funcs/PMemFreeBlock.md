@@ -1,4 +1,4 @@
-# Function [PMem](mods/PMem.md).PMemFreeBlock
+# Function [PMem](PMem).PMemFreeBlock
 
 Frees a block of physical pageframes
 
@@ -31,9 +31,9 @@ None
 
 ## Functions called by PMemFreeBlock
 
-* [PMemFindRegion](funcs/PMemFindRegion.md) - Finds a region?
+* [PMemFindRegion](PMemFindRegion) - Finds a region?
 
 ## Functions that call PMemFreeBlock
 
-* [PMemInit](funcs/PMemInit.md) - Sets up the pageframe allocaor
+* [PMemInit](PMemInit) - Sets up the pageframe allocaor
 

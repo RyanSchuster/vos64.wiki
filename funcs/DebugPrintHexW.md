@@ -1,4 +1,4 @@
-# Function [Debug](mods/Debug.md).DebugPrintHexW
+# Function [Debug](Debug).DebugPrintHexW
 
 Prints a (16-bit) word in hex
 
@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintHexW
 
-* [DebugPrintHex](funcs/DebugPrintHex.md) - Internally called by DebugPrintHex[B|W|D|Q]
+* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
 
 ## Functions that call DebugPrintHexW
 
