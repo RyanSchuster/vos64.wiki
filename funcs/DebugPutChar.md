@@ -37,5 +37,5 @@ None
 * [DebugPutRaw](DebugPutRaw) - Prints a character, not handling special characters
 * [DebugCoreDump](DebugCoreDump) - Dumps a block of memory to the screen in hex/ascii
 * [DebugRegComp](DebugRegComp) - Compares two register snapshots
-* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
+* DebugPrintHex - Internally called by DebugPrintHex[B|W|D|Q]
 

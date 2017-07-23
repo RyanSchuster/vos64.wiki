@@ -27,7 +27,7 @@ None
 ## Functions called by PMemFree2M
 
 * [BitmapRangeClear](BitmapRangeClear) - Clears a block of bits in a bitmap
-* [PMemFindRegion](PMemFindRegion) - Finds a region?
+* PMemFindRegion - Finds a region?
 
 ## Functions that call PMemFree2M
 

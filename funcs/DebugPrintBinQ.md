@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintBinQ
 
-* [DebugPrintBin](DebugPrintBin) - Internally called by DebugPrintBin[B|W|D|Q]
+* DebugPrintBin - Internally called by DebugPrintBin[B|W|D|Q]
 
 ## Functions that call DebugPrintBinQ
 

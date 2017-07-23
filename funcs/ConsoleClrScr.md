@@ -24,7 +24,7 @@ None
 
 ## Functions called by ConsoleClrScr
 
-* [ConsoleUpdateCursor](ConsoleUpdateCursor) - Updates the blinky hardware cursor
+* ConsoleUpdateCursor - Updates the blinky hardware cursor
 
 ## Functions that call ConsoleClrScr
 

@@ -31,7 +31,7 @@ None
 * [BitmapRangeSet](BitmapRangeSet) - Sets a block of bits in a bitmap
 * [BitmapRangeClear](BitmapRangeClear) - Clears a block of bits in a bitmap
 * [BitmapRangeFind](BitmapRangeFind) - Finds the first block of clear bits in a bitmap
-* [BitmapPrint](BitmapPrint) - Prints bitmap contents for debugging
+* BitmapPrint - Prints bitmap contents for debugging
 * [DebugRegComp](DebugRegComp) - Compares two register snapshots
 
 ## Functions that call BitmapTest

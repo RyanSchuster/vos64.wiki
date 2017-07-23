@@ -27,7 +27,7 @@ None
 ## Functions called by PMemFree4K
 
 * [BitmapBitClear](BitmapBitClear) - Clears a bit in a bitmap
-* [PMemFindRegion](PMemFindRegion) - Finds a region?
+* PMemFindRegion - Finds a region?
 
 ## Functions that call PMemFree4K
 

@@ -27,8 +27,8 @@ None
 
 ## Functions called by ConsolePutChar
 
-* [ConsoleScroll](ConsoleScroll) - Scrolls the console output by one line
-* [ConsoleUpdateCursor](ConsoleUpdateCursor) - Updates the blinky hardware cursor
+* ConsoleScroll - Scrolls the console output by one line
+* ConsoleUpdateCursor - Updates the blinky hardware cursor
 
 ## Functions that call ConsolePutChar
 

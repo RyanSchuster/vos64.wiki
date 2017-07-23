@@ -31,7 +31,7 @@ None
 
 ## Functions called by PMemFreeBlock
 
-* [PMemFindRegion](PMemFindRegion) - Finds a region?
+* PMemFindRegion - Finds a region?
 
 ## Functions that call PMemFreeBlock
 

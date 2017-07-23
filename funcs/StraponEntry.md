@@ -26,7 +26,7 @@ None
 
 ## Functions called by StraponEntry
 
-* [StraponMapPage](StraponMapPage) - Maps a 2M pageframe into virtual memory
+* StraponMapPage - Maps a 2M pageframe into virtual memory
 * [Entry](Entry) - Entry point for the kernel proper
 
 ## Functions that call StraponEntry

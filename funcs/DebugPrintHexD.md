@@ -26,7 +26,7 @@ None
 
 ## Functions called by DebugPrintHexD
 
-* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
+* DebugPrintHex - Internally called by DebugPrintHex[B|W|D|Q]
 
 ## Functions that call DebugPrintHexD
 

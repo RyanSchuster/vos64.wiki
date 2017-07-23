@@ -26,11 +26,11 @@ None
 
 ## Functions called by DebugPrintHexQ
 
-* [DebugPrintHex](DebugPrintHex) - Internally called by DebugPrintHex[B|W|D|Q]
+* DebugPrintHex - Internally called by DebugPrintHex[B|W|D|Q]
 
 ## Functions that call DebugPrintHexQ
 
-* [BitmapPrint](BitmapPrint) - Prints bitmap contents for debugging
+* BitmapPrint - Prints bitmap contents for debugging
 * [DebugCoreDump](DebugCoreDump) - Dumps a block of memory to the screen in hex/ascii
 * [DebugRegComp](DebugRegComp) - Compares two register snapshots
 

@@ -28,7 +28,7 @@ None
 
 ## Functions that call DebugNewLine
 
-* [BitmapPrint](BitmapPrint) - Prints bitmap contents for debugging
+* BitmapPrint - Prints bitmap contents for debugging
 * [DebugCoreDump](DebugCoreDump) - Dumps a block of memory to the screen in hex/ascii
 * [DebugRegComp](DebugRegComp) - Compares two register snapshots
 
